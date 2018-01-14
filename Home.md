@@ -6,4 +6,4 @@ I will log the things I have done in order to get trough the courses of beta.fre
 Cheers!
 
 * I've started with the basics of HTML5 and the basics of CSS
-* * This was used as some kind of refreshment. The most important thing I've taken from that is that the structure of the HTML-site is very important and that in CSS you have an hierachy in which styles are overwritten (the is the feature '!important' which tells the browser to use this style!)
+* This was used as some kind of refreshment. The most important thing I've taken from that is that the structure of the HTML-site is very important and that in CSS you have an hierachy in which styles are overwritten (the is the feature '!important' which tells the browser to use this style!)
